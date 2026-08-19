@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NORTHBOUND — Made to Move.</title>
+  <meta name="description" content="Northbound — timeless pieces for those who keep moving forward.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">FREE UK SHIPPING ON ORDERS OVER £75 <span>•</span> EASY 30 DAY RETURNS</div>
+
+  <header class="site-header">
+    <button class="mobile-menu" aria-label="Open menu">☰</button>
+    <nav class="nav-left">
+      <a href="#shop">SHOP</a><a href="#collection">COLLECTIONS</a><a href="#about">ABOUT</a><a href="#journal">JOURNAL</a>
+    </nav>
+    <a class="brand-lockup" href="#top" aria-label="Northbound home">
+      <span class="logo-mark">N</span><span class="brand-name">NORTHBOUND</span><span class="brand-tag">MADE TO MOVE.</span>
+    </a>
+    <div class="nav-right">
+      <button aria-label="Search" id="searchBtn">⌕</button><button aria-label="Account">♙</button>
+      <button aria-label="Cart" id="cartBtn">▢ <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="background-image:url('assets/hero.jpg')">
+      <div class="hero-overlay"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">DROP 001</p>
+        <h1>MADE<br>TO MOVE.</h1>
+        <p>TIMELESS PIECES FOR<br>THOSE WHO KEEP MOVING<br>FORWARD.</p>
+        <div class="actions"><a class="btn light" href="#collection">SHOP DROP 001</a><a class="btn outline" href="#journal">WATCH FILM ▷</a></div>
+      </div>
+      <div class="hero-side">S 53°08' W<br>2 13°46' W<div class="side-line"></div><span>Ｎ</span></div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="collection-intro"><p class="eyebrow dark">DROP 001</p><h2>NO DIRECTION<br>BUT FORWARD.</h2><div class="short-rule"></div><p>Our first collection is a reminder that you don't need to have it all figured out. Just keep going.</p><a class="btn dark" href="#shop">SHOP THE COLLECTION</a></div>
+      <div class="product-grid" id="shop"></div>
+    </section>
+
+    <section class="purpose" id="about" style="background-image:url('assets/purpose.jpg')">
+      <div class="purpose-overlay"></div><div class="purpose-copy"><p class="eyebrow">OUR PURPOSE</p><h2>BUILT FOR THE JOURNEY.</h2><p>Northbound is for the early risers, the risk takers, the dreamers and the doers.</p><p>We create timeless pieces designed to move with you, wherever you're going and whatever you're building.</p><p>No unnecessary noise. No chasing trends. Just good clothing, strong design and a reason to keep moving.</p><strong>NORTHBOUND. MADE TO MOVE.</strong><br><a class="btn light" href="#about">OUR STORY</a></div>
+    </section>
+
+    <section class="features">
+      <article><span>♧</span><h3>SUSTAINABLE MATERIALS</h3><p>Thoughtful fabrics and responsible options selected for every drop.</p></article>
+      <article><span>⌂</span><h3>TIMELESS DESIGN</h3><p>Minimal, functional pieces made to last beyond the season.</p></article>
+      <article><span>◎</span><h3>MADE TO ORDER</h3><p>We produce only what's ordered to reduce unnecessary waste.</p></article>
+      <article><span>▱</span><h3>FAST UK SHIPPING</h3><p>Clear delivery options and free UK shipping over £75.</p></article>
+      <article><span>↻</span><h3>30 DAY RETURNS</h3><p>No fuss returns and exchanges on eligible orders.</p></article>
+    </section>
+
+    <section class="editorial" id="journal">
+      <article class="editorial-card" style="background-image:url('assets/editorial.jpg')"><div><p class="eyebrow">QUALITY THAT MOVES</p><h3>Premium fabrics.<br>Built to last.</h3><a class="btn outline" href="#about">LEARN MORE</a></div></article>
+      <article class="editorial-card road"><div><p class="eyebrow">JOIN THE NORTHBOUND CREW</p><h3>Early access.<br>Exclusive drops.<br>Members only.</h3><button class="btn outline" id="joinBtn">JOIN NOW</button></div></article>
+      <article class="editorial-card dark-card"><div><p class="eyebrow">OUR JOURNAL</p><h3>Stories, inspiration and everything Northbound.</h3><button class="btn outline" id="journalBtn">READ MORE</button></div></article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="newsletter"><div><p class="eyebrow">STAY NORTHBOUND</p><p>Join for early access to new drops, exclusive offers and stories from the road.</p></div><form id="newsletter"><input type="email" placeholder="Enter your email" required><button>→</button></form></div>
+    <div class="footer-grid"><div><h4>SHOP</h4><a href="#shop">All Products</a><a href="#shop">T-Shirts</a><a href="#shop">Hoodies</a><a href="#shop">Sweatpants</a><a href="#shop">Accessories</a></div><div><h4>CUSTOMER CARE</h4><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Size Guide</a><a href="#">FAQs</a><a href="#">Contact Us</a></div><div><h4>ABOUT</h4><a href="#about">Our Story</a><a href="#about">Sustainability</a><a href="#journal">Journal</a><a href="#">Stockists</a><a href="#">Affiliates</a></div><div class="footer-brand"><span class="logo-mark">N</span><span class="brand-name">NORTHBOUND</span><span class="brand-tag">MADE TO MOVE.</span></div></div>
+    <div class="footer-bottom"><span>© 2026 NORTHBOUND. ALL RIGHTS RESERVED.</span><span>PRIVACY POLICY &nbsp; TERMS & CONDITIONS</span></div>
+  </footer>
+
+  <aside class="drawer" id="cartDrawer"><div class="drawer-head"><h2>YOUR CART</h2><button id="closeCart">×</button></div><div id="cartItems"></div><div class="cart-total"><span>SUBTOTAL</span><strong id="cartTotal">£0.00</strong></div><button class="btn dark full" id="checkoutBtn">CHECKOUT</button><p class="drawer-note">Shipping calculated at checkout. Free UK shipping over £75.</p></aside>
+  <div class="backdrop" id="backdrop"></div>
+  <div class="modal" id="productModal"><button class="modal-close" id="closeModal">×</button><div id="modalContent"></div></div>
+  <div class="toast" id="toast">Added to cart.</div>
+  <script src="script.js"></script>
+</body>
+</html>
