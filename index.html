@@ -1,1 +1,106 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>NORTHBOUND — NORTHBOUND</title><meta name="description" content="NORTHBOUND — Made to Move."><link rel="stylesheet" href="styles.css"></head><body ><div data-site-header></div><main id="top"><section class="hero" style="background-image:url('assets/hero-clean.jpg')"><div class="hero-copy"><p class="eyebrow">DROP 001</p><h1>MADE<br>TO MOVE.</h1><p>TIMELESS PIECES FOR<br>THOSE WHO KEEP MOVING<br>FORWARD.</p><div class="actions"><a class="btn light" href="collections.html">SHOP DROP 001</a><a class="btn outline" href="journal.html">WATCH FILM ▷</a></div></div><div class="hero-side">S 53°08' W<br>2 13°46' W<div class="side-line"></div><span>Ｎ</span></div></section><section class="collection"><div class="collection-intro"><p class="eyebrow dark">DROP 001</p><h2>NO DIRECTION<br>BUT FORWARD.</h2><div class="short-rule"></div><p>Our first collection is a reminder that you don't need to have it all figured out. Just keep going.</p><a class="btn dark" href="collections.html">SHOP THE COLLECTION</a></div><div class="product-grid" id="homeProducts"></div></section><section class="purpose" style="background-image:url('assets/purpose-clean.jpg')"><div class="purpose-copy"><p class="eyebrow">OUR PURPOSE</p><h2>BUILT FOR THE JOURNEY.</h2><p>Northbound is for the early risers, the risk takers, the dreamers and the doers.</p><p>We create timeless pieces designed to move with you, wherever you're going and whatever you're building.</p><p>No unnecessary noise. No chasing trends. Just good clothing, strong design and a reason to keep moving.</p><strong>NORTHBOUND. MADE TO MOVE.</strong><br><a class="btn light" href="about.html">OUR STORY</a></div></section><section class="features"><article><span>♧</span><h3>SUSTAINABLE MATERIALS</h3><p>Thoughtful fabrics and responsible options selected for every drop.</p></article><article><span>⌂</span><h3>TIMELESS DESIGN</h3><p>Minimal, functional pieces made to last beyond the season.</p></article><article><span>◎</span><h3>MADE TO ORDER</h3><p>We produce only what's ordered to reduce unnecessary waste.</p></article><article><span>▱</span><h3>FAST UK SHIPPING</h3><p>Clear delivery options and free UK shipping over £75.</p></article><article><span>↻</span><h3>30 DAY RETURNS</h3><p>No fuss returns and exchanges on eligible orders.</p></article></section><section class="editorial"><article class="editorial-card" style="background-image:url('assets/editorial-quality.jpg')"><div><p class="eyebrow">QUALITY THAT MOVES</p><h3>Premium fabrics.<br>Built to last.</h3><a class="btn outline" href="about.html">LEARN MORE</a></div></article><article class="editorial-card" style="background-image:url('assets/editorial-crew.jpg')"><div><p class="eyebrow">JOIN THE NORTHBOUND CREW</p><h3>Early access.<br>Exclusive drops.<br>Members only.</h3><a class="btn outline" href="account.html">JOIN NOW</a></div></article><article class="editorial-card" style="background-image:url('assets/editorial-journal.jpg')"><div><p class="eyebrow">OUR JOURNAL</p><h3>Stories, inspiration and everything Northbound.</h3><a class="btn outline" href="journal.html">READ MORE</a></div></article></section></main><div data-site-footer></div><div class="toast" id="toast"></div><script src="script.js"></script><script src="site.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NORTHBOUND — Made to Move.</title>
+<meta name="description" content="NORTHBOUND — Drop 001. No Direction But Forward.">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="experience.css">
+</head>
+<body class="experience-page">
+<div data-site-header></div>
+<main id="top">
+  <section class="xp-hero">
+    <div class="xp-hero-copy">
+      <p class="eyebrow">NORTHBOUND / DROP 001</p>
+      <h1>MADE TO<br><span>MOVE.</span></h1>
+      <p class="xp-lede">Every piece starts with the same idea: good clothing should move with you, not get in the way.</p>
+      <button class="xp-btn xp-btn-light" data-scroll-to="#drop001">EXPLORE DROP 001 <span>↓</span></button>
+    </div>
+    <div class="xp-hero-image" aria-hidden="true">
+      <div class="xp-hero-overlay"></div>
+      <div class="xp-hero-lines"></div>
+      <div class="xp-hero-stamp">N<br><small>MADE TO MOVE.</small></div>
+      <div class="xp-scroll">SCROLL <i></i> N</div>
+    </div>
+  </section>
+
+  <section class="drop-stage" id="drop001">
+    <div class="drop-intro">
+      <p class="eyebrow dark">DROP 001</p>
+      <h2>NO DIRECTION<br>BUT FORWARD.</h2>
+      <div class="short-rule"></div>
+      <p>Our first collection is a reminder that you don't need to have it all figured out. Just keep going.</p>
+      <div class="drop-controls">
+        <button class="round-control" id="dropPrev" aria-label="Previous products">←</button>
+        <button class="round-control" id="dropNext" aria-label="Next products">→</button>
+      </div>
+      <button class="btn dark" data-scroll-to="#drop001">SHOP THE COLLECTION</button>
+      <p class="drag-hint"><span>↔</span> DRAG THE COLLECTION</p>
+    </div>
+
+    <div class="drop-viewport" id="dropViewport">
+      <div class="product-orbit" id="productOrbit">
+        <article class="orbit-card" data-index="0" data-product="Essential Tee" data-price="£34.99" data-image="assets/product-1.jpg">
+          <div class="orbit-image"><img src="assets/product-1.jpg" alt="NORTHBOUND Essential Tee"></div>
+          <div class="orbit-meta"><span>01</span><h3>ESSENTIAL TEE</h3><strong>£34.99</strong><div class="swatches"><i></i><i></i><i></i></div></div>
+          <span class="orbit-badge">CORE</span>
+        </article>
+        <article class="orbit-card" data-index="1" data-product="Oversized Tee" data-price="£39.99" data-image="assets/product-2.jpg">
+          <div class="orbit-image"><img src="assets/product-2.jpg" alt="NORTHBOUND Oversized Tee"></div>
+          <div class="orbit-meta"><span>02</span><h3>OVERSIZED TEE</h3><strong>£39.99</strong><div class="swatches"><i></i><i></i><i></i><i></i></div></div>
+        </article>
+        <article class="orbit-card" data-index="2" data-product="Signature Hoodie" data-price="£69.99" data-image="assets/product-3.jpg">
+          <div class="orbit-image"><img src="assets/product-3.jpg" alt="NORTHBOUND Signature Hoodie"></div>
+          <div class="orbit-meta"><span>03</span><h3>SIGNATURE HOODIE</h3><strong>£69.99</strong><div class="swatches"><i></i><i></i><i></div></div>
+          <span class="orbit-badge hot">SIGNATURE</span>
+        </article>
+        <article class="orbit-card" data-index="3" data-product="Essential Sweatpant" data-price="£59.99" data-image="assets/product-4.jpg">
+          <div class="orbit-image"><img src="assets/product-4.jpg" alt="NORTHBOUND Essential Sweatpant"></div>
+          <div class="orbit-meta"><span>04</span><h3>ESSENTIAL SWEATPANT</h3><strong>£59.99</strong><div class="swatches"><i></i><i></i><i></div></div>
+        </article>
+        <article class="orbit-card" data-index="4" data-product="Northbound Cap" data-price="£29.99" data-image="assets/product-5.jpg">
+          <div class="orbit-image"><img src="assets/product-5.jpg" alt="NORTHBOUND Cap"></div>
+          <div class="orbit-meta"><span>05</span><h3>NORTHBOUND CAP</h3><strong>£29.99</strong><div class="swatches"><i></i><i></i><i></div></div>
+        </article>
+      </div>
+      <div class="orbit-glow"></div>
+    </div>
+  </section>
+
+  <section class="quick-look" id="quickLook" aria-hidden="true">
+    <div class="quick-look-backdrop"></div>
+    <div class="quick-look-panel">
+      <button class="quick-close" id="quickClose" aria-label="Close">×</button>
+      <div class="quick-media"><img id="quickImage" src="" alt=""></div>
+      <div class="quick-copy"><p class="eyebrow dark">DROP 001</p><h2 id="quickName">PRODUCT</h2><p id="quickPrice"></p><p>Selected from the first NORTHBOUND collection. Designed to move with you.</p><div class="quick-tags"><span>MADE TO MOVE</span><span>LIMITED DROP</span><span>UK SHIPPING</span></div><button class="btn dark" id="quickDismiss">CLOSE QUICK LOOK</button></div>
+    </div>
+  </section>
+
+  <section class="journey-split" id="journey">
+    <div class="journey-copy"><p class="eyebrow">OUR STORY</p><h2>BUILT FOR<br>THE JOURNEY.</h2><p>Northbound is for the early risers, the risk takers, the dreamers and the doers.</p><p>We create timeless pieces designed to move with you, wherever you're going and whatever you're building.</p><p>No unnecessary noise. No chasing trends. Just good clothing, strong design and a reason to keep moving.</p><strong>NORTHBOUND. MADE TO MOVE.</strong><br><a class="btn light" href="about.html">READ OUR STORY</a></div>
+    <div class="journey-image"><div class="journey-marker">53° 08' N<br>2° 13' W</div></div>
+  </section>
+
+  <section class="features xp-features">
+    <article><span>♧</span><h3>SUSTAINABLE MATERIALS</h3><p>Thoughtful organic and recycled fabrics.</p></article>
+    <article><span>⌂</span><h3>TIMELESS DESIGN</h3><p>Minimal, functional pieces made beyond the season.</p></article>
+    <article><span>◎</span><h3>MADE TO ORDER</h3><p>We produce only what is ordered.</p></article>
+    <article><span>▱</span><h3>FAST UK SHIPPING</h3><p>Clear delivery options across the UK.</p></article>
+    <article><span>↻</span><h3>30 DAY RETURNS</h3><p>No-fuss returns on eligible orders.</p></article>
+  </section>
+
+  <section class="xp-marquee"><div class="marquee-track"><span>NORTHBOUND</span><b>•</b><span>MADE TO MOVE</span><b>•</b><span>NO DIRECTION BUT FORWARD</span><b>•</b><span>NORTHBOUND</span><b>•</b><span>MADE TO MOVE</span><b>•</b></div></section>
+
+  <section class="xp-explore">
+    <div class="xp-explore-card quality"><p class="eyebrow">QUALITY THAT MOVES</p><h3>Premium fabrics.<br>Built to last.</h3><a class="btn outline" href="about.html">LEARN MORE →</a></div>
+    <div class="xp-explore-card crew"><p class="eyebrow">JOIN THE NORTHBOUND CREW</p><h3>Early access.<br>Exclusive drops.<br>Members only.</h3><a class="btn outline" href="account.html">JOIN NOW →</a></div>
+    <div class="xp-explore-card journal"><p class="eyebrow">OUR JOURNAL</p><h3>Stories, inspiration and everything Northbound.</h3><a class="btn outline" href="journal.html">READ MORE →</a></div>
+  </section>
+
+  <section class="xp-signup"><div><p class="eyebrow">STAY NORTHBOUND</p><h2>THE ROAD DOESN'T<br>WAIT.</h2></div><div><p>Join for early access to new drops, exclusive offers and stories from the road.</p><form id="xpNewsletter"><input type="email" placeholder="ENTER YOUR EMAIL" required><button>JOIN THE JOURNEY →</button></form></div></section>
+</main>
+<div data-site-footer></div>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script><script src="site.js"></script><script src="experience.js"></script>
+</body></html>
