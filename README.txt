@@ -1,18 +1,10 @@
-NORTHBOUND — DROP 001 WEBSITE
+NORTHBOUND — multi-page static ecommerce prototype
 
-This is a self-contained static front-end website. No Node.js is required.
+Open index.html.
 
-FILES
-- index.html
-- styles.css
-- script.js
-- assets/ (local visual assets)
+Pages included:
+index, shop, collections, tshirts, hoodies, sweatpants, accessories, product, about, sustainability, journal, shipping, returns, size-guide, faqs, contact, stockists, affiliates, account, basket, checkout, privacy, terms.
 
-HOW TO RUN
-1. Unzip the folder.
-2. Double-click index.html, or serve the folder with any basic static web server.
-3. The shop, product modal, cart, localStorage cart persistence, newsletter interaction and responsive mobile layout work in the browser.
+Basket, quantities, account creation/login and checkout details use localStorage in the browser. Payment is deliberately not connected.
 
-IMPORTANT
-The checkout is intentionally a demo. Connect Shopify, Stripe, WooCommerce, or another payment provider before taking real orders.
-The product imagery in assets is concept imagery created for the NORTHBOUND visual direction. Replace it with final approved supplier/product photography before launch.
+All product images are local assets from the Northbound designs created for this project.
